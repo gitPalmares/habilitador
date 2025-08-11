@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PALMARES REPOSITORIOS SVN\\Proyecto_ERP_Habilitador Sistema\\trunk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2781D2FE-8519-444F-9C86-3607B566C918}|HabilitadorSistema.csproj|c:\\palmares repositorios svn\\proyecto_erp_habilitador sistema\\trunk\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2781D2FE-8519-444F-9C86-3607B566C918}|HabilitadorSistema.csproj|solutionrelative:frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2781D2FE-8519-444F-9C86-3607B566C918}|HabilitadorSistema.csproj|C:\\PALMARES REPOSITORIOS SVN\\Proyecto_ERP_Habilitador Sistema\\trunk\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2781D2FE-8519-444F-9C86-3607B566C918}|HabilitadorSistema.csproj|solutionrelative:frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPrincipal.cs",
+              "DocumentMoniker": "C:\\PALMARES REPOSITORIOS SVN\\Proyecto_ERP_Habilitador Sistema\\trunk\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "frmPrincipal.cs",
+              "ToolTip": "C:\\PALMARES REPOSITORIOS SVN\\Proyecto_ERP_Habilitador Sistema\\trunk\\frmPrincipal.cs",
+              "RelativeToolTip": "frmPrincipal.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAWwMoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T12:36:40.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\PALMARES REPOSITORIOS SVN\\Proyecto_ERP_Habilitador Sistema\\trunk\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "frmPrincipal.cs",
+              "ToolTip": "C:\\PALMARES REPOSITORIOS SVN\\Proyecto_ERP_Habilitador Sistema\\trunk\\frmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T12:36:32.796Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
